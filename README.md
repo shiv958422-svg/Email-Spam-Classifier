@@ -1,3 +1,4 @@
+
 # 📧 Email Spam Classifier - ML Minor Project
 
 ## 🚀 Easy Run Methods
@@ -40,3 +41,6 @@ cd "c:\Users\Lenovo\Documents\email spam"
 
 ---
 **Created for ML Minor Project - Email Spam Detection** 🚀
+
+# Email-Spam-Classifier
+Python Based Email Spam Classification Project
